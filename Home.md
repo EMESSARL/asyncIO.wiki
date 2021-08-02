@@ -14,9 +14,9 @@ Il existe quatre macros qui permettent de gérer les ensembles:
 
 La syntaxe d'un select se présente ainsi comme suit:
 
-       __int select(int nfds, fd_set *restrict readfds,
+      `int select(int nfds, fd_set *restrict readfds,
                   fd_set *restrict writefds, fd_set *restrict exceptfds,
-                  struct timeval *restrict timeout);__
+                  struct timeval *restrict timeout);`
 Où **ndfs** représente le plus grand nombre des descripteurs de fichiers définis dans chaque set
 et **timeout** est un timer qui spécifie le temps pendant lequel select doit attendre qu'un descripteurs de fichier soit prêt
 
